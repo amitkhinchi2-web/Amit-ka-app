@@ -14,7 +14,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -o School_Help_Separate_HTML_Android_Project.zip -d extracted
+          unzip -o School_Help_Separate_HTML_Android_Project(1).zip -d extracted
 
       - name: Check extracted files
         run: |
